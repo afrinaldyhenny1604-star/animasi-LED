@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #00ffcc;
+    font-size: 65px;
+    letter-spacing: 8px;
+    text-shadow:
+        0 0 10px #00ffcc,
+        0 0 20px #00ffcc,
+        0 0 40px #00ffcc;
+
+    transition: opacity 0.5s ease;
+    animation: kedip 1.5s infinite alternate;
+}
+
+p {
+    color: white;
+    margin-top: 20px;
+    letter-spacing: 5px;
+}
+
+@keyframes kedip {
+    from {
+        text-shadow:
+            0 0 5px #00ffcc,
+            0 0 10px #00ffcc;
+    }
+}
